@@ -14,3 +14,10 @@ __ __
 __ __
 ## FAQs
 Soon!
+
+__ __
+## Images:
+![alt](https://raw.githubusercontent.com/ApexTeamPL/Apex-Plugins/refs/heads/master/docs/MoreAlts/imgs/Screenshot_20250819-181255.Discord.png)
+![alt](https://raw.githubusercontent.com/ApexTeamPL/Apex-Plugins/refs/heads/master/docs/MoreAlts/imgs/Screenshot_20250819-181222.Discord.png)
+![alt](https://raw.githubusercontent.com/ApexTeamPL/Apex-Plugins/refs/heads/master/docs/MoreAlts/imgs/Screenshot_20250819-181213.Discord.png)
+![alt](https://raw.githubusercontent.com/ApexTeamPL/Apex-Plugins/refs/heads/master/docs/MoreAlts/imgs/Screenshot_20250819-180257.Discord.png)
