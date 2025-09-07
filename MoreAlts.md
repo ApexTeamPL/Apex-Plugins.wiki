@@ -31,7 +31,7 @@ A: We don't provide (for now) any way to reset your backup encryption (password)
 
 Q: I have other issues not written here. Where can I ask for help?
 
-A: I am in Revenge server. Also you can always dm me (@win8.1vmuser) on dc or email me at vmuser-plugins-issues.encroach760@aleeas.com (IT IS REAL ENAIL, I use aliases to prevent spam.)
+A: I am in Revenge server. Also you can always dm me (@win8.1vmuser) on dc or email me at vmuser-plugins-issues.encroach760@aleeas.com (IT IS REAL EMAIL, I use aliases to prevent spam.)
 __ __
 ## Images:
 ![alt](https://raw.githubusercontent.com/ApexTeamPL/Apex-Plugins/refs/heads/master/docs/MoreAlts/imgs/Screenshot_20250819-181255.Discord.png)
